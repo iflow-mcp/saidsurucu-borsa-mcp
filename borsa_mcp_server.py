@@ -1617,7 +1617,7 @@ async def get_fund_portfolio(
 
 
 
-@app.tool(description="Compare Turkish mutual funds: side-by-side performance analysis. FUNDS ONLY.", task=True)
+@app.tool(description="Compare Turkish mutual funds: side-by-side performance analysis. FUNDS ONLY.")
 async def compare_funds(
     fund_type: str = Field("EMK", description="Fund type: 'YAT' (Investment Funds), 'EMK' (Pension Funds), 'BYF' (ETFs), 'GYF' (REITs), 'GSYF' (Venture Capital)."),
     start_date: str = Field(None, description="Start date in DD.MM.YYYY format (e.g., '25.05.2025'). If not provided, defaults to 30 days ago."),
@@ -3410,7 +3410,6 @@ async def get_tahvil_faizleri() -> TahvilFaizleriSonucu:
 
 @app.tool(
     description="VALUE INVESTING: Complete Buffett value analysis (4 metrics in 1)",
-    task=True
 )
 async def calculate_buffett_value_analysis(
     ticker_kodu: Annotated[str, Field(
@@ -3478,7 +3477,6 @@ async def calculate_buffett_value_analysis(
 
 @app.tool(
     description="VALUE INVESTING: Calculate comprehensive financial analysis (11 metrics in 4 categories)",
-    task=True
 )
 async def calculate_comprehensive_analysis(
     ticker_kodu: Annotated[str, Field(
@@ -3529,7 +3527,6 @@ async def calculate_comprehensive_analysis(
 
 @app.tool(
     description="FINANCIAL HEALTH: Core financial health analysis (5 metrics in 1 call)",
-    task=True
 )
 async def calculate_core_financial_health(
     ticker_kodu: Annotated[str, Field(
@@ -3585,7 +3582,6 @@ async def calculate_core_financial_health(
 
 @app.tool(
     description="FINANCIAL STABILITY: Advanced metrics - bankruptcy risk and real growth (2 metrics in 1 call)",
-    task=True
 )
 async def calculate_advanced_metrics(
     ticker_kodu: Annotated[str, Field(

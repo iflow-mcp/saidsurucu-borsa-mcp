@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "borsa-mcp"
+name = "iflow-mcp_saidsurucu_borsa-mcp"
 version = "0.7.0"
 description = "A modular MCP Server for Borsa Istanbul (BIST) data using KAP and Yahoo Finance."
 readme = "README.md"
@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.scripts]
-borsa-mcp = "borsa_mcp_server:main"
+iflow-mcp_saidsurucu_borsa-mcp = "borsa_mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
